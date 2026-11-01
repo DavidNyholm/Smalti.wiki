@@ -4,8 +4,9 @@ smalti is a C++20 GUI library for desktop applications that look like current ap
 
 - [Build and use](Build-and-use): requirements, presets, using smalti in a project, the examples
 - [What it looks like](What-it-looks-like): the API in a few lines, and screenshots
-- [Widgets](Widgets): every control in v0.1 and how it behaves
+- [Widgets](Widgets): every control and how it behaves
 - [Layout](Layout): Column, Row, Grid, Spacer and Card
+- [Themes](Themes): theme files: the format, every token, and how errors are reported
 - [Events and threading](Events-and-threading): the event loop, callbacks, `post()`, motion
 - [Memory and safety](Memory-and-safety): `Ref<T>`, removal, what is and is not promised
 - [Text and fonts](Text-and-fonts): Inter, the TrueType reader, how text is drawn

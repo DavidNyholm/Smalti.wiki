@@ -2,7 +2,7 @@
 
 What comes after v0.1, in order. Each version is tagged on `main` only after the full suite, the sanitizers, the injected bugs and a review round pass.
 
-**v0.2 "Words": text input and themes as files.**
+**v0.2 "Words": text input and themes as files.** Released as 0.2.0 on 2026-11-01.
 - `TextBox`: caret, selection, word jumps, clipboard, undo, password mode, input-method placement.
 - Clipboard on both platforms.
 - Themes as data files (JSON with comments) with live reload: edit a theme and the running app restyles itself. Precise errors that never half-apply a theme, and a page describing the format for people and for agents.
